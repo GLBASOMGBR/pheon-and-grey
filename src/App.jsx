@@ -424,7 +424,7 @@ export default function App() {
                 <CheckCircle2 className="w-10 h-10 text-emerald-700 mx-auto" />
                 <h3 className="mt-4 font-serif text-2xl text-slate-900">Message Sent</h3>
                 <p className="mt-2 text-sm text-slate-600">
-                  Thank you. Your enquiry has been logged for Gareth Lloyd.
+                  Thank you. Your enquiry has been logged.
                 </p>
               </div>
             ) : (
