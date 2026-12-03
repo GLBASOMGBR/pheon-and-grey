@@ -1,0 +1,164 @@
+{
+  "brand": {
+    "name": "Pheon & Grey Ltd",
+    "tagline": "Strategic technology advisory",
+    "companyRegistration": "Pheon & Grey Ltd is registered in England & Wales (company number 17026173)."
+  },
+  "navigation": {
+    "homeLabel": "About Pheon & Grey",
+    "garethLabel": "Gareth Lloyd: Chief Information Officer",
+    "heritageLabel": "Heritage",
+    "contactLabel": "Contact"
+  },
+  "homePage": {
+    "headline": "From complex challenges to decisive outcomes.",
+    "introParagraphs": [
+      "Pheon & Grey provides bespoke consulting services to organisations navigating periods of significant technology transition, growth, or structural complexity.",
+      "Named for the heraldic symbols relating to focused insight, scaling barriers, and embedding change, we bring a sharp, analytical perspective to every engagement. We do not offer off-the-shelf solutions; instead, we partner with leadership teams to surmount obstacles and build sustainable momentum through the intelligent application of technology."
+    ],
+    "expertise": {
+      "heading": "Our expertise",
+      "intro": "We operate primarily through direct referrals. Our work focuses on the high-stakes integration of technology into the fabric of mid to large-scale business operations:",
+      "items": [
+        {
+          "title": "Strategic navigation & AI strategy",
+          "description": "Providing the “Pheon” – the incisive acumen and analysis required to penetrate market complexities and implement AI frameworks that deliver measurable gains in operational efficiency."
+        },
+        {
+          "title": "Operational scaling & digital transformation",
+          "description": "Implementing the Scaling Ladder© framework – the digital structures and processes necessary for an ambitious, stable ascent across varied, geographically dispersed portfolios."
+        },
+        {
+          "title": "Business-first technology leadership",
+          "description": "Ensuring technology and data investments are not just functional, but act as primary drivers of business value and operational transformation."
+        },
+        {
+          "title": "Transition & transformation",
+          "description": "Leading confidential assignments that require a balance of high-level diplomacy and rigorous digital implementation."
+        }
+      ]
+    },
+    "confidentiality": {
+      "heading": "Confidentiality",
+      "intro": "We recognise that the most critical transformations often involve sensitive strategic shifts. Pheon & Grey undertakes sensitive, non-disclosure-bound projects, including:",
+      "items": [
+        "Independent strategic reviews of digital maturity and AI readiness for Board-level stakeholders.",
+        "Crisis management and operational “barrier-breaking” through technology recovery.",
+        "Investment and roadmap optimisation, technology due diligence, and organisational design."
+      ]
+    },
+    "ctaSection": {
+      "heading": "Contact us",
+      "body": "Our engagements are selective to ensure maximum impact and dedicated focus. If you require a partner to help scale a barrier, sharpen a digital strategy, or accelerate your AI journey, please reach out directly.",
+      "buttonLabel": "Contact us"
+    }
+  },
+  "garethPage": {
+    "heading": "Gareth Lloyd: Chief Information Officer",
+    "leadParagraph": "An executive technology leader (CIO/CDIO) and digital pathfinder with a record of aligning technological innovation with corporate strategy to drive digital transformation and commercial efficiency.",
+    "secondParagraph": "With a career spanning blue-chip consultancy, public sector leadership, and international industrial enterprises, Gareth provides the strategic literacy and technical credentials required to transform legacy IT functions into modern, data-driven, AI-smart partners. Trusted adviser to CEOs and boards, he bridges the gap between technological possibility and measurable competitive advantage.",
+    "impactSection": {
+      "heading": "Record of transformational impact",
+      "intro": "Gareth has a proven history of shaping IT strategy and delivering complex, high-stakes modernisation programmes across high-scrutiny, regulated sectors:",
+      "items": [
+        {
+          "title": "Public sector open data and transparency",
+          "description": "As Chief Digital Information Officer for Companies House, orchestrated the landmark Open Data initiative, scaling data access from 1 million to 11 million searches per day and modernising the UK’s corporate transparency infrastructure."
+        },
+        {
+          "title": "International IoT & digital transformation",
+          "description": "Serving as CDIO for Loxam Powered Access, led the digital transformation of 150 EMEA sites and pioneered large-scale IoT integration for a fleet of 50,000 machines, driving new data-driven business models."
+        },
+        {
+          "title": "AI-driven sector leadership",
+          "description": "As Chief Information and Transformation Officer at Stonewater, repositioned a major UK housing provider as an industry leader in AI adoption and Smart Homes IoT, using technology to deliver tangible ROI and improved customer outcomes."
+        },
+        {
+          "title": "M&A, investor readiness & integration",
+          "description": "Leading complex technology due diligence, post-merger integration, and strategy for Next 15 and Trinity Mirror, and supporting the successful trade sale of Exec-Appointments to the Financial Times."
+        }
+      ]
+    },
+    "pedigreeSection": {
+      "heading": "Multi-literate business pedigree",
+      "intro": "Gareth combines deep technical expertise with fundamental business acumen, creating a unique, board-ready perspective:",
+      "items": [
+        {
+          "title": "Oxford Strategy & Innovation",
+          "description": "Received the Dean’s Award for Best Overall Mark for a Masters Diploma in Strategy and Innovation from the University of Oxford – Saïd Business School."
+        },
+        {
+          "title": "Chartered Accountant (ACA)",
+          "description": "A Chartered Accountant (ICAEW) with global Big Four consultancy experience (Deloitte), ensuring my technology leadership is supported by deep commercial and financial understanding."
+        },
+        {
+          "title": "Legal Background (LLB, LPC)",
+          "description": "Previous academic studies in law ensure a broad perspective on governance, risk, and complex compliance frameworks."
+        },
+        {
+          "title": "Certified CIO",
+          "description": "Formally trained and certified for executive technology leadership."
+        }
+      ]
+    },
+    "capacitiesSection": {
+      "heading": "Advisory, fractional CIO & Non-Executive Director roles",
+      "intro": "Gareth provides advisory services to organisations navigating structural complexity or rapid transformation. He is open to supporting organisations in a variety of capacities:",
+      "items": [
+        {
+          "title": "Fractional or interim CIO",
+          "description": "Immediate, targeted expert intervention for complex technology challenges."
+        },
+        {
+          "title": "Advisory",
+          "description": "Providing strategic counsel to CEOs and Boards on technology, data, and digital transformation."
+        },
+        {
+          "title": "Non-Executive Director (NED)",
+          "description": "Offering board-level governance, scrutiny, and strategic challenge, particularly where technology is a key lever for organisational growth."
+        }
+      ],
+      "closingNote": "If you require support with technology strategy and delivery, please contact us for more information."
+    }
+  },
+  "heritagePage": {
+    "heading": "Heritage: Pheon & Grey",
+    "metaDate": "October 23, 2026",
+    "metaAuthor": "garethdlloyd",
+    "subheading": "Heritage",
+    "intro": "The heritage of the name Pheon & Grey is the traditional Welsh Lloyd family coat of arms:",
+    "nameMeanings": [
+      {
+        "term": "Pheon",
+        "description": "heraldic barbed arrow representing wit, precision, and incisive strength. In technology transformation, this reflects the acuity required to cut through operational complexity."
+      },
+      {
+        "term": "Grey",
+        "description": "derived from the Welsh Llwyd/Lloyd, meaning grey or wise. In technology advisory terms, this represents the sound judgment and seasoned experience needed to guide board-level technology investments."
+      }
+    ],
+    "mottoParagraph": "The Lloyd family motto reads “Heb dduw heb ddym, Dhuw a digon.” Translating to English as “Without God without anything, God is enough;” and pronounced phonetically “HEB thee-oo HEB theem, DEEW ah DEE-gon.” The Lloyd surname traces its roots back to Montgomeryshire (modern Powys).",
+    "emblemsHeading": "The emblems within the coat of arms reflect:",
+    "emblems": [
+      {
+        "term": "Pheon",
+        "description": "central downward-pointing barbed broad arrow, signifying strategic focus, sharpness, and strength."
+      },
+      {
+        "term": "Scaling Ladders",
+        "description": "emblems of fearlessness and ambition, drawn from siege warfare and castle escalade; rooted in ancestral lore helping Lord Rhys at Cardigan Castle in 1164. Representing structured ascent and overcoming entrenched barriers."
+      },
+      {
+        "term": "Castle",
+        "description": "marking enduring enterprise, resilience, and secure foundations."
+      }
+    ]
+  },
+  "contactPage": {
+    "heading": "Contact",
+    "body": "We operate mainly through direct referral, via our network or via trusted third parties. To discuss how we can support your business, contact us directly via email or LinkedIn messaging.",
+    "registrationNote": "Pheon & Grey Ltd is registered in England & Wales (company number 17026173).",
+    "email": "gareth@pheonandgrey.com",
+    "linkedinUrl": "https://www.linkedin.com/in/garethdlloyd/"
+  }
+}
