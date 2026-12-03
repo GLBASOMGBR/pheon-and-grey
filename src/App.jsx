@@ -47,7 +47,6 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#FAF9F6] text-slate-900 font-sans selection:bg-slate-900 selection:text-white flex flex-col">
-      {/* Header */}
       <header className="sticky top-0 z-40 bg-[#FAF9F6]/95 backdrop-blur border-b border-slate-200/80">
         <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between gap-4">
           <button
@@ -100,7 +99,6 @@ export default function App() {
             </button>
           </nav>
 
-          {/* Compact Navigation for Mobile & Tablet */}
           <div className="flex lg:hidden items-center gap-4 text-xs font-medium overflow-x-auto">
             <button
               onClick={() => navigateTo('home')}
@@ -130,11 +128,9 @@ export default function App() {
         </div>
       </header>
 
-      {/* Main Content */}
       <main className="flex-grow">
         {activeTab === 'home' && (
           <>
-            {/* Hero */}
             <section className="py-20 md:py-28 max-w-6xl mx-auto px-6 border-b border-slate-200/80">
               <div className="max-w-3xl">
                 <h1 className="font-serif text-4xl sm:text-5xl md:text-[54px] text-slate-900 leading-[1.12] tracking-tight">
@@ -148,7 +144,6 @@ export default function App() {
               </div>
             </section>
 
-            {/* Our expertise */}
             <section className="py-20 max-w-6xl mx-auto px-6 border-b border-slate-200/80">
               <div className="max-w-3xl">
                 <h2 className="font-serif text-3xl text-slate-900">
@@ -174,7 +169,6 @@ export default function App() {
               </div>
             </section>
 
-            {/* Confidentiality */}
             <section className="py-20 max-w-6xl mx-auto px-6 border-b border-slate-200/80">
               <div className="max-w-3xl">
                 <h2 className="font-serif text-3xl text-slate-900">
@@ -191,7 +185,6 @@ export default function App() {
               </div>
             </section>
 
-            {/* Contact CTA */}
             <section className="py-20 max-w-6xl mx-auto px-6">
               <div className="max-w-3xl">
                 <h2 className="font-serif text-3xl text-slate-900">
@@ -233,7 +226,261 @@ export default function App() {
               <p>{content.garethPage.secondParagraph}</p>
             </div>
 
-            {/* Record of transformational impact */}
             <div className="mt-14 pt-10 border-t border-slate-200">
               <h2 className="font-serif text-2xl sm:text-3xl text-slate-900">
                 {content.garethPage.impactSection.heading}
+              </h2>
+              <p className="mt-4 text-slate-600 leading-relaxed">
+                {content.garethPage.impactSection.intro}
+              </p>
+              <ul className="mt-6 space-y-5 text-slate-700 list-disc pl-5 leading-relaxed">
+                {content.garethPage.impactSection.items.map((item, idx) => (
+                  <li key={idx}>
+                    <strong className="font-semibold text-slate-900">{item.title}:</strong>{' '}
+                    {item.description}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="mt-14 pt-10 border-t border-slate-200">
+              <h2 className="font-serif text-2xl sm:text-3xl text-slate-900">
+                {content.garethPage.pedigreeSection.heading}
+              </h2>
+              <p className="mt-4 text-slate-600 leading-relaxed">
+                {content.garethPage.pedigreeSection.intro}
+              </p>
+              <ul className="mt-6 space-y-4 text-slate-700 list-disc pl-5 leading-relaxed">
+                {content.garethPage.pedigreeSection.items.map((item, idx) => (
+                  <li key={idx}>
+                    <strong className="font-semibold text-slate-900">{item.title}:</strong>{' '}
+                    {item.description}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="mt-14 pt-10 border-t border-slate-200">
+              <h2 className="font-serif text-2xl sm:text-3xl text-slate-900">
+                {content.garethPage.capacitiesSection.heading}
+              </h2>
+              <p className="mt-4 text-slate-600 leading-relaxed">
+                {content.garethPage.capacitiesSection.intro}
+              </p>
+              <ul className="mt-6 space-y-4 text-slate-700 list-disc pl-5 leading-relaxed">
+                {content.garethPage.capacitiesSection.items.map((item, idx) => (
+                  <li key={idx}>
+                    <strong className="font-semibold text-slate-900">{item.title}:</strong>{' '}
+                    {item.description}
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-8 text-slate-700 leading-relaxed">
+                {content.garethPage.capacitiesSection.closingNote}
+              </p>
+              <div className="mt-6">
+                <button
+                  onClick={() => navigateTo('contact')}
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-slate-900 text-white text-sm font-medium rounded-sm hover:bg-slate-800 transition-colors"
+                >
+                  {content.navigation.contactLabel}
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+              </div>
+            </div>
+          </section>
+        )}
+
+        {activeTab === 'heritage' && (
+          <section className="py-16 md:py-24 max-w-4xl mx-auto px-6">
+            <h1 className="font-serif text-4xl sm:text-5xl text-slate-900">
+              {content.heritagePage.heading}
+            </h1>
+            <p className="mt-3 text-xs uppercase tracking-wider text-slate-500">
+              {content.heritagePage.metaDate} &nbsp;|&nbsp; {content.heritagePage.metaAuthor}
+            </p>
+
+            <div className="mt-10 pt-8 border-t border-slate-200 space-y-6 text-slate-700 leading-relaxed">
+              <h2 className="font-serif text-2xl text-slate-900">
+                {content.heritagePage.subheading}
+              </h2>
+              <p>{content.heritagePage.intro}</p>
+
+              <ul className="space-y-4 list-disc pl-5">
+                {content.heritagePage.nameMeanings.map((item, idx) => (
+                  <li key={idx}>
+                    <strong className="font-semibold text-slate-900">{item.term}:</strong>{' '}
+                    {item.description}
+                  </li>
+                ))}
+              </ul>
+
+              <p>{content.heritagePage.mottoParagraph}</p>
+
+              <p className="font-medium text-slate-900 pt-2">
+                {content.heritagePage.emblemsHeading}
+              </p>
+              <ul className="space-y-4 list-disc pl-5">
+                {content.heritagePage.emblems.map((item, idx) => (
+                  <li key={idx}>
+                    <strong className="font-semibold text-slate-900">{item.term}:</strong>{' '}
+                    {item.description}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
+
+        {activeTab === 'contact' && (
+          <section className="py-16 md:py-24 max-w-4xl mx-auto px-6">
+            <h1 className="font-serif text-4xl sm:text-5xl text-slate-900">
+              {content.contactPage.heading}
+            </h1>
+            <p className="mt-6 text-lg text-slate-700 leading-relaxed">
+              {content.contactPage.body}
+            </p>
+
+            <div className="mt-8 flex flex-wrap gap-4">
+              <a
+                href={`mailto:${content.contactPage.email}`}
+                className="inline-flex items-center gap-2.5 px-6 py-3.5 bg-slate-900 text-white text-sm font-medium rounded-sm hover:bg-slate-800 transition-colors"
+              >
+                <Mail className="w-4 h-4" />
+                {content.contactPage.email}
+              </a>
+              <a
+                href={content.contactPage.linkedinUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2.5 px-6 py-3.5 bg-white border border-slate-300 text-slate-800 text-sm font-medium rounded-sm hover:border-slate-400 transition-colors"
+              >
+                <Linkedin className="w-4 h-4" />
+                LinkedIn
+              </a>
+              <button
+                onClick={() => setContactOpen(true)}
+                className="inline-flex items-center gap-2 px-6 py-3.5 bg-white border border-slate-300 text-slate-800 text-sm font-medium rounded-sm hover:border-slate-400 transition-colors"
+              >
+                Send a direct message
+              </button>
+            </div>
+
+            <p className="mt-12 pt-8 border-t border-slate-200 text-sm text-slate-500">
+              {content.contactPage.registrationNote}
+            </p>
+          </section>
+        )}
+      </main>
+
+      <footer className="bg-slate-950 text-slate-400 py-14 border-t border-slate-900">
+        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+          <div className="flex items-center gap-3.5 text-white">
+            <PheonLogo className="w-8 h-8 text-white" />
+            <div>
+              <span className="block font-serif text-lg leading-none">{content.brand.name}</span>
+              <span className="block text-[10px] uppercase tracking-[0.2em] text-slate-400 mt-1">
+                {content.brand.tagline}
+              </span>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap gap-6 text-sm">
+            <button onClick={() => navigateTo('home')} className="hover:text-white transition-colors">
+              {content.navigation.homeLabel}
+            </button>
+            <button onClick={() => navigateTo('gareth')} className="hover:text-white transition-colors">
+              {content.navigation.garethLabel}
+            </button>
+            <button onClick={() => navigateTo('heritage')} className="hover:text-white transition-colors">
+              {content.navigation.heritageLabel}
+            </button>
+            <button onClick={() => navigateTo('contact')} className="hover:text-white transition-colors">
+              {content.navigation.contactLabel}
+            </button>
+          </div>
+        </div>
+        <div className="max-w-6xl mx-auto px-6 mt-10 pt-6 border-t border-slate-800/80 text-xs text-slate-500">
+          <span>{content.brand.companyRegistration}</span>
+        </div>
+      </footer>
+
+      {contactOpen && (
+        <div className="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-4">
+          <div className="bg-white max-w-lg w-full rounded-sm shadow-2xl border border-slate-200 p-8 relative">
+            <button
+              onClick={() => {
+                setContactOpen(false);
+                setSubmitted(false);
+              }}
+              className="absolute top-5 right-5 text-slate-400 hover:text-slate-700"
+              aria-label="Close modal"
+            >
+              <X className="w-5 h-5" />
+            </button>
+
+            {submitted ? (
+              <div className="py-8 text-center">
+                <CheckCircle2 className="w-10 h-10 text-emerald-700 mx-auto" />
+                <h3 className="mt-4 font-serif text-2xl text-slate-900">Message Sent</h3>
+                <p className="mt-2 text-sm text-slate-600">
+                  Thank you. Your enquiry has been logged for Gareth Lloyd.
+                </p>
+              </div>
+            ) : (
+              <>
+                <h3 className="font-serif text-2xl text-slate-900">
+                  {content.contactPage.heading}
+                </h3>
+                <p className="mt-2 text-sm text-slate-600">{content.contactPage.body}</p>
+
+                <form onSubmit={handleFormSubmit} className="mt-6 space-y-4">
+                  <div>
+                    <label className="block text-xs font-semibold uppercase tracking-wider text-slate-700">
+                      Name
+                    </label>
+                    <input
+                      type="text"
+                      required
+                      className="mt-1 w-full px-3.5 py-2.5 border border-slate-300 rounded-sm text-sm focus:outline-none focus:border-slate-900"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-semibold uppercase tracking-wider text-slate-700">
+                      Email
+                    </label>
+                    <input
+                      type="email"
+                      required
+                      className="mt-1 w-full px-3.5 py-2.5 border border-slate-300 rounded-sm text-sm focus:outline-none focus:border-slate-900"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-semibold uppercase tracking-wider text-slate-700">
+                      Message
+                    </label>
+                    <textarea
+                      rows={4}
+                      required
+                      className="mt-1 w-full px-3.5 py-2.5 border border-slate-300 rounded-sm text-sm focus:outline-none focus:border-slate-900"
+                    />
+                  </div>
+                  <div className="flex items-center gap-2 text-xs text-slate-500">
+                    <ShieldCheck className="w-4 h-4 text-slate-700 shrink-0" />
+                    <span>All discussions are treated in strict confidence.</span>
+                  </div>
+                  <button
+                    type="submit"
+                    className="w-full py-3 bg-slate-900 text-white text-sm font-medium rounded-sm hover:bg-slate-800 transition-colors"
+                  >
+                    Send Message
+                  </button>
+                </form>
+              </>
+            )}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
