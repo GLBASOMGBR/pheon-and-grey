@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { ArrowRight, CheckCircle2, Linkedin, Mail, ShieldCheck, X } from 'lucide-react';
 import content from './content.json';
 
+const WEB3FORMS_ACCESS_KEY = '742e34f4-a330-40e8-a01b-1d5422b37a93';
+
 function PheonLogo({ className = 'w-9 h-9' }) {
   return (
     <svg
@@ -34,15 +36,42 @@ export default function App() {
   const [activeTab, setActiveTab] = useState('home');
   const [contactOpen, setContactOpen] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState('');
 
   const navigateTo = (tab) => {
     setActiveTab(tab);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const handleFormSubmit = (e) => {
+  const handleFormSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    setSubmitError('');
+
+    const formData = new FormData(e.target);
+    formData.append('access_key', WEB3FORMS_ACCESS_KEY);
+    formData.append('subject', 'New Website Enquiry - Pheon & Grey');
+    formData.append('from_name', 'Pheon & Grey Website');
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: formData,
+      });
+      const data = await response.json();
+
+      if (data.success) {
+        setSubmitted(true);
+        e.target.reset();
+      } else {
+        setSubmitError(data.message || 'Unable to send message. Please email directly.');
+      }
+    } catch {
+      setSubmitError('Network error. Please try again or email directly.');
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -412,6 +441,7 @@ export default function App() {
               onClick={() => {
                 setContactOpen(false);
                 setSubmitted(false);
+                setSubmitError('');
               }}
               className="absolute top-5 right-5 text-slate-400 hover:text-slate-700"
               aria-label="Close modal"
@@ -424,7 +454,7 @@ export default function App() {
                 <CheckCircle2 className="w-10 h-10 text-emerald-700 mx-auto" />
                 <h3 className="mt-4 font-serif text-2xl text-slate-900">Message Sent</h3>
                 <p className="mt-2 text-sm text-slate-600">
-                  Thank you. Your enquiry has been logged.
+                  Thank you. Your enquiry has been sent directly to Gareth Lloyd.
                 </p>
               </div>
             ) : (
@@ -435,12 +465,14 @@ export default function App() {
                 <p className="mt-2 text-sm text-slate-600">{content.contactPage.body}</p>
 
                 <form onSubmit={handleFormSubmit} className="mt-6 space-y-4">
+                  <input type="checkbox" name="botcheck" className="hidden" />
                   <div>
                     <label className="block text-xs font-semibold uppercase tracking-wider text-slate-700">
                       Name
                     </label>
                     <input
                       type="text"
+                      name="name"
                       required
                       className="mt-1 w-full px-3.5 py-2.5 border border-slate-300 rounded-sm text-sm focus:outline-none focus:border-slate-900"
                     />
@@ -451,6 +483,7 @@ export default function App() {
                     </label>
                     <input
                       type="email"
+                      name="email"
                       required
                       className="mt-1 w-full px-3.5 py-2.5 border border-slate-300 rounded-sm text-sm focus:outline-none focus:border-slate-900"
                     />
@@ -460,20 +493,25 @@ export default function App() {
                       Message
                     </label>
                     <textarea
+                      name="message"
                       rows={4}
                       required
                       className="mt-1 w-full px-3.5 py-2.5 border border-slate-300 rounded-sm text-sm focus:outline-none focus:border-slate-900"
                     />
                   </div>
+                  {submitError && (
+                    <p className="text-xs text-red-700">{submitError}</p>
+                  )}
                   <div className="flex items-center gap-2 text-xs text-slate-500">
                     <ShieldCheck className="w-4 h-4 text-slate-700 shrink-0" />
                     <span>All discussions are treated in strict confidence.</span>
                   </div>
                   <button
                     type="submit"
-                    className="w-full py-3 bg-slate-900 text-white text-sm font-medium rounded-sm hover:bg-slate-800 transition-colors"
+                    disabled={submitting}
+                    className="w-full py-3 bg-slate-900 text-white text-sm font-medium rounded-sm hover:bg-slate-800 transition-colors disabled:opacity-50"
                   >
-                    Send Message
+                    {submitting ? 'Sending...' : 'Send Message'}
                   </button>
                 </form>
               </>
