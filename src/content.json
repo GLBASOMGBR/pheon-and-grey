@@ -12,13 +12,13 @@
     "playgroundLabel": "Playground"
   },
   "homePage": {
-    "headline": "Stabilise, Simplify, Scale. Pragmatic technology leadership for regulated businesses.",
+    "headline": "Stabilise-Simplify-Scale. Pragmatic technology leadership for regulated businesses.",
     "introParagraphs": [
-      "Pheon & Grey is the independent advisory practice of Gareth Lloyd. We work selectively with CEOs, boards, and investors in regulated, asset-heavy, and federated organisations that need clear-eyed scrutiny of their technology estate, operating model, or AI investments.",
-      "We do not sell software or generic frameworks. We apply a continuous operational loop—Stabilise, Simplify, Scale—to fix under-performing IT functions, consolidate systems after mergers, and turn data and AI investments into measurable financial returns."
+      "Pheon & Grey is an independent technology advisory practice led by Gareth Lloyd. We work selectively with CEOs, boards, and investors in regulated, asset-heavy, and federated organisations that need clear-eyed scrutiny of their technology estate, operating model, or AI investments.",
+      "We apply three core principles in a continuous operational cycle - Stabilise-Simplify-Scale - to fix under-performing IT functions, consolidate systems after mergers, and turn data and AI investments into measurable financial returns."
     ],
     "expertise": {
-      "heading": "How we work: the Stabilise, Simplify, Scale loop",
+      "heading": "How we work: the Stabilise-Simplify-Scale loop",
       "intro": "Like the OODA Loop, all three principles run concurrently across an organisation, while each specific problem, platform, or process moves sequentially through the cycle:",
       "items": [
         {
@@ -107,9 +107,13 @@
       ]
     },
     "capacitiesSection": {
-      "heading": "Board, advisory & fractional roles",
+      "heading": "Executive, board & advisory roles",
       "intro": "Areas of focus for boards, investors, and executive teams:",
       "items": [
+        {
+          "title": "C-suite and executive leadership",
+          "description": "Permanent, interim, or fractional CIO and CDIO roles leading technology, data, and transformation functions in regulated, asset-heavy, or federated organisations."
+        },
         {
           "title": "Non-Executive Director (NED)",
           "description": "Serving on main boards and Audit, Risk, or Finance Committees where technology capex, cyber resilience, or post-merger integration carry material risk."
