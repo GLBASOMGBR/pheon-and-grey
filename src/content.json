@@ -1,124 +1,129 @@
 {
   "brand": {
     "name": "Pheon & Grey Ltd",
-    "tagline": "Strategic technology advisory",
+    "tagline": "Technology governance & advisory",
     "companyRegistration": "Pheon & Grey Ltd is registered in England & Wales (company number 17026173)."
   },
   "navigation": {
     "homeLabel": "About Pheon & Grey",
     "garethLabel": "Gareth Lloyd: Chief Information Officer",
     "heritageLabel": "Heritage",
-    "contactLabel": "Contact"
+    "contactLabel": "Contact",
+    "playgroundLabel": "Playground"
   },
   "homePage": {
-    "headline": "Strategic clarity | Digital ascent. From complex challenges to decisive outcomes.",
+    "headline": "Stabilise, Simplify, Scale. Pragmatic technology leadership for regulated businesses.",
     "introParagraphs": [
-      "Pheon & Grey provides bespoke consulting services to organisations navigating periods of significant technology transition, growth, or structural complexity.",
-      "Named for the heraldic symbols relating to focused insight, scaling barriers, and embedding change, we bring a sharp, analytical perspective to every engagement. We do not offer off-the-shelf solutions; instead, we partner with leadership teams to surmount obstacles and build sustainable momentum through the intelligent application of technology."
+      "Pheon & Grey is the independent advisory practice of Gareth Lloyd. We work selectively with CEOs, boards, and investors in regulated, asset-heavy, and federated organisations that need clear-eyed scrutiny of their technology estate, operating model, or AI investments.",
+      "We do not sell software or generic frameworks. We apply a continuous operational loop—Stabilise, Simplify, Scale—to fix under-performing IT functions, consolidate systems after mergers, and turn data and AI investments into measurable financial returns."
     ],
     "expertise": {
-      "heading": "Our expertise",
-      "intro": "We operate primarily through direct referrals. Our work focuses on the high-stakes integration of technology into the fabric of mid to large-scale business operations:",
+      "heading": "How we work: the Stabilise, Simplify, Scale loop",
+      "intro": "Like the OODA Loop, all three principles run concurrently across an organisation, while each specific problem, platform, or process moves sequentially through the cycle:",
       "items": [
         {
-          "title": "Strategic navigation & AI strategy",
-          "description": "Providing the “Pheon” – the incisive acumen and analysis required to penetrate market complexities and implement AI frameworks that deliver measurable gains in operational efficiency."
+          "title": "1. Stabilise: stop leakage and fix controls",
+          "description": "Audit what is actually happening beneath the board pack. Address urgent cyber and regulatory gaps (such as ISO 27001 or data privacy compliance), halt failing or misaligned spend, and align the IT operating model to how the business actually operates."
         },
         {
-          "title": "Operational scaling & digital transformation",
-          "description": "Implementing the Scaling Ladder© framework – the digital structures and processes necessary for an ambitious, stable ascent across varied, geographically dispersed portfolios."
+          "title": "2. Simplify: consolidate and integrate",
+          "description": "Modernise legacy platforms and untangle post-merger estates without disrupting daily operations. Retire overlapping systems, build clean API layers, and establish a unified data model across ERP, CRM, and field service platforms."
         },
         {
-          "title": "Business-first technology leadership",
-          "description": "Ensuring technology and data investments are not just functional, but act as primary drivers of business value and operational transformation."
+          "title": "3. Scale: deploy for P&L return",
+          "description": "Move past speculative pilots. Apply AI, automation, and IoT across the estate strictly where they cut cost-to-serve, improve asset safety, or open new revenue streams, with audited financial tracking."
         },
         {
-          "title": "Transition & transformation",
-          "description": "Leading confidential assignments that require a balance of high-level diplomacy and rigorous digital implementation."
+          "title": "4. Loop back: prevent regression",
+          "description": "Every scaled capability creates new attack surfaces, elastic cloud spend, and operational debt. Continuous monitoring, FinOps unit-cost tracking, and rationalisation feed straight back into Stabilise and Simplify."
         }
       ]
     },
     "confidentiality": {
-      "heading": "Confidentiality",
-      "intro": "We recognise that the most critical transformations often involve sensitive strategic shifts. Pheon & Grey undertakes sensitive, non-disclosure-bound projects, including:",
+      "heading": "Where we add value",
+      "intro": "We operate primarily through direct referrals and handle sensitive, non-disclosure-bound assignments including:",
       "items": [
-        "Independent strategic reviews of digital maturity and AI readiness for Board-level stakeholders.",
-        "Crisis management and operational “barrier-breaking” through technology recovery.",
-        "Investment and roadmap optimisation, technology due diligence, and organisational design."
+        "Non-Executive Director (NED) governance on main boards and Audit, Risk, or Finance Committees where technology capex, cyber resilience, or post-merger integration carry material risk.",
+        "Independent 60-day board diagnostics covering digital maturity, IT operating models, vendor contracts, and AI investment cases for CEOs and private equity investors.",
+        "Confidential turnaround and advisory support through stalled ERP/CRM programmes, legacy system wind-downs, or incoming CIO transitions."
       ]
     },
     "ctaSection": {
-      "heading": "Contact us",
-      "body": "Our engagements are selective to ensure maximum impact and dedicated focus. If you require a partner to help scale a barrier, sharpen a digital strategy, or accelerate your AI journey, please reach out directly.",
+      "heading": "Contact",
+      "body": "Enquiries are handled directly and in confidence. If you need independent scrutiny of a technology estate, post-merger plan, or AI business case, get in touch.",
       "buttonLabel": "Contact us"
     }
   },
   "garethPage": {
     "heading": "Gareth Lloyd: Chief Information Officer",
-    "leadParagraph": "An executive technology leader (CIO/CDIO) and digital pathfinder with a record of aligning technological innovation with corporate strategy to drive digital transformation and commercial efficiency.",
-    "secondParagraph": "With a career spanning blue-chip consultancy, public sector leadership, and international industrial enterprises, Gareth provides the strategic literacy and technical credentials required to transform legacy IT functions into modern, data-driven, AI-smart partners. Trusted adviser to CEOs and boards, he bridges the gap between technological possibility and measurable competitive advantage.",
+    "leadParagraph": "I lead technology, data, and transformation functions in regulated, asset-heavy, and federated organisations. My work focuses on fixing under-performing IT estates, consolidating systems after mergers, and turning AI and IoT investments into measurable financial returns.",
+    "secondParagraph": "Alongside executive technology leadership, I am a Chartered Accountant (ACA, Deloitte), hold a law degree (LLB) and LPC, and won the Dean's Award for Best Overall Mark in the Postgraduate Diploma in Strategy and Innovation at Oxford Saïd Business School. I evaluate technology spend through a commercial and governance lens, not a technical one.",
     "impactSection": {
-      "heading": "Record of transformational impact",
-      "intro": "Gareth has a proven history of shaping IT strategy and delivering complex, high-stakes modernisation programmes across high-scrutiny, regulated sectors:",
+      "heading": "Track record",
+      "intro": "Verified outcomes across regulated, public sector, federated, and multi-site operational environments:",
       "items": [
         {
-          "title": "Public sector open data and transparency",
-          "description": "As Chief Digital Information Officer for Companies House, orchestrated the landmark Open Data initiative, scaling data access from 1 million to 11 million searches per day and modernising the UK’s corporate transparency infrastructure."
+          "title": "Post-merger IT and operating model turnaround",
+          "description": "At Next 15 Group PLC (£470m turnover, 24 autonomous brands), reversed a failing centralised IT mandate, insourced data privacy to save over £1m a year, merged two disparate IT teams, and cut staff attrition below 5%."
         },
         {
-          "title": "International IoT & digital transformation",
-          "description": "Serving as CDIO for Loxam Powered Access, led the digital transformation of 150 EMEA sites and pioneered large-scale IoT integration for a fleet of 50,000 machines, driving new data-driven business models."
+          "title": "Applied AI and asset management at scale",
+          "description": "At Stonewater Housing (40,000 homes), moved the organisation from a decade of under-investment to industry-leading deployment of AI and IoT. Replaced £350 physical stock condition surveys with AI virtual surveys at £3.75 per home (a 98% cost reduction, taking annual coverage from 20% to over 90%), cut arrears by 20% using AI income collection, and reduced maintenance callouts by up to 25% through remote video assistance."
         },
         {
-          "title": "AI-driven sector leadership",
-          "description": "As Chief Information and Transformation Officer at Stonewater, repositioned a major UK housing provider as an industry leader in AI adoption and Smart Homes IoT, using technology to deliver tangible ROI and improved customer outcomes."
+          "title": "Commercial IoT and international modernisation",
+          "description": "At Loxam Powered Access (£300m turnover, 150 EMEA sites), connected 50,000 machines to an Azure IoT platform, recovered over £2m a year in unbilled weekend and end-of-contract usage, grew UK SME market share by £3m to £5m, and secured the sector's first ISO 27001 certification to win enterprise tenders."
         },
         {
-          "title": "M&A, investor readiness & integration",
-          "description": "Leading complex technology due diligence, post-merger integration, and strategy for Next 15 and Trinity Mirror, and supporting the successful trade sale of Exec-Appointments to the Financial Times."
+          "title": "Public sector open data and cloud resilience",
+          "description": "At Companies House (180m corporate records), turned around the open data programme to scale daily searches from 1m to 11m in year one, partnered with HMRC on structured digital filings, and migrated core platforms to the cloud, cutting unplanned downtime by 83%."
+        },
+        {
+          "title": "Earlier M&A and board experience",
+          "description": "Main board Non-Executive Director and Finance Committee member at Curo Group (12,000 homes). Previously Director of Operations and Product at Trinity Mirror Digital (£100m portfolio, 10% margin improvement) and COO at Exec-Appointments through its £8m trade sale to the Financial Times."
         }
       ]
     },
     "pedigreeSection": {
-      "heading": "Multi-literate business pedigree",
-      "intro": "Gareth combines deep technical expertise with fundamental business acumen, creating a unique, board-ready perspective:",
+      "heading": "Credentials",
+      "intro": "Technology delivery backed by financial, legal, and strategic training:",
       "items": [
         {
           "title": "Oxford Strategy & Innovation",
-          "description": "Received the Dean’s Award for Best Overall Mark for a Masters Diploma in Strategy and Innovation from the University of Oxford – Saïd Business School."
+          "description": "Postgraduate Diploma in Strategy and Innovation (Distinction), University of Oxford, Saïd Business School (Dean's Award for Best Overall Mark)."
         },
         {
           "title": "Chartered Accountant (ACA)",
-          "description": "A Chartered Accountant (ICAEW) with global Big Four consultancy experience (Deloitte), ensuring my technology leadership is supported by deep commercial and financial understanding."
+          "description": "Institute of Chartered Accountants in England and Wales (ICAEW), with Big Four consulting experience at Deloitte in London and Sydney."
         },
         {
-          "title": "Legal Background (LLB, LPC)",
-          "description": "Previous academic studies in law ensure a broad perspective on governance, risk, and complex compliance frameworks."
+          "title": "Legal background (LLB, LPC)",
+          "description": "Postgraduate Diploma in Legal Practice (Merit), College of Law, York, and LLB (Hons, 2:1), University of Leicester."
         },
         {
           "title": "Certified CIO",
-          "description": "Formally trained and certified for executive technology leadership."
+          "description": "Certified Chief Information Officer (SIAS/TLC)."
         }
       ]
     },
     "capacitiesSection": {
-      "heading": "Advisory, fractional CIO & Non-Executive Director roles",
-      "intro": "Gareth provides advisory services to organisations navigating structural complexity or rapid transformation. He is open to supporting organisations in a variety of capacities:",
+      "heading": "Board, advisory & fractional roles",
+      "intro": "Areas of focus for boards, investors, and executive teams:",
       "items": [
         {
-          "title": "Fractional or interim CIO",
-          "description": "Immediate, targeted expert intervention for complex technology challenges."
-        },
-        {
-          "title": "Advisory",
-          "description": "Providing strategic counsel to CEOs and Boards on technology, data, and digital transformation."
-        },
-        {
           "title": "Non-Executive Director (NED)",
-          "description": "Offering board-level governance, scrutiny, and strategic challenge, particularly where technology is a key lever for organisational growth."
+          "description": "Serving on main boards and Audit, Risk, or Finance Committees where technology capex, cyber resilience, or post-merger integration carry material risk."
+        },
+        {
+          "title": "Independent board diagnostics",
+          "description": "Short, fixed-scope reviews of digital maturity, IT operating models, vendor contracts, and AI investment cases for CEOs and private equity investors."
+        },
+        {
+          "title": "Confidential turnaround and advisory",
+          "description": "Supporting executive teams through stalled ERP/CRM programmes, legacy system wind-downs, or incoming CIO transitions."
         }
       ],
-      "closingNote": "If you require support with technology strategy and delivery, please contact us for more information."
+      "closingNote": "Enquiries are handled directly and in confidence."
     }
   },
   "heritagePage": {
@@ -153,6 +158,15 @@
         "description": "marking enduring enterprise, resilience, and secure foundations."
       }
     ]
+  },
+  "playgroundPage": {
+    "heading": "Playground",
+    "intro": "Small digital tools and working prototypes built to solve practical problems.",
+    "appTitle": "WalkOn: London Tube map walking app",
+    "appDescription": "A Zones 1-3 walking route and step-count calculator originally built during the London Underground strike.",
+    "appUrl": "https://sites.google.com/view/walkon-tubemapwalkingapp/full-page-embed",
+    "fallbackLabel": "Open WalkOn in full screen",
+    "fallbackNote": "If the embedded app does not display in your browser, use the full-screen link above."
   },
   "contactPage": {
     "heading": "Contact",

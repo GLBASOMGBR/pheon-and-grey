@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowRight, CheckCircle2, Linkedin, Mail, ShieldCheck, X } from 'lucide-react';
+import { ArrowRight, CheckCircle2, ExternalLink, Linkedin, Mail, ShieldCheck, X } from 'lucide-react';
 import content from './content.json';
 
 const WEB3FORMS_ACCESS_KEY = '742e34f4-a330-40e8-a01b-1d5422b37a93';
@@ -361,6 +361,47 @@ export default function App() {
           </section>
         )}
 
+        {activeTab === 'playground' && (
+          <section className="py-16 md:py-24 max-w-6xl mx-auto px-6">
+            <div className="max-w-3xl mb-10">
+              <h1 className="font-serif text-4xl sm:text-5xl text-slate-900">
+                {content.playgroundPage.heading}
+              </h1>
+              <p className="mt-4 text-lg text-slate-600 leading-relaxed">
+                {content.playgroundPage.intro}
+              </p>
+            </div>
+
+            <div className="pt-8 border-t border-slate-200 grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div className="p-8 bg-white border border-slate-200/90 rounded-sm shadow-2xs flex flex-col justify-between">
+                <div>
+                  <span className="inline-block text-[11px] uppercase tracking-[0.18em] text-slate-500 mb-3">
+                    Web App Prototype
+                  </span>
+                  <h2 className="font-serif text-2xl text-slate-900">
+                    {content.playgroundPage.appTitle}
+                  </h2>
+                  <p className="mt-3 text-slate-600 leading-relaxed text-sm">
+                    {content.playgroundPage.appDescription}
+                  </p>
+                </div>
+
+                <div className="mt-8">
+                  <a
+                    href={content.playgroundPage.appUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-slate-900 text-white text-sm font-medium rounded-sm hover:bg-slate-800 transition-colors"
+                  >
+                    Launch WalkOn
+                    <ExternalLink className="w-4 h-4" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+        )}
+
         {activeTab === 'contact' && (
           <section className="py-16 md:py-24 max-w-4xl mx-auto px-6">
             <h1 className="font-serif text-4xl sm:text-5xl text-slate-900">
@@ -423,6 +464,9 @@ export default function App() {
             </button>
             <button onClick={() => navigateTo('heritage')} className="hover:text-white transition-colors">
               {content.navigation.heritageLabel}
+            </button>
+            <button onClick={() => navigateTo('playground')} className="hover:text-white transition-colors">
+              {content.navigation.playgroundLabel}
             </button>
             <button onClick={() => navigateTo('contact')} className="hover:text-white transition-colors">
               {content.navigation.contactLabel}
