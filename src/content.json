@@ -170,7 +170,15 @@
     "appDescription": "A Zones 1-3 walking route and step-count calculator originally built during the London Underground strike.",
     "appUrl": "https://sites.google.com/view/walkon-tubemapwalkingapp/full-page-embed",
     "fallbackLabel": "Open WalkOn in full screen",
-    "fallbackNote": "If the embedded app does not display in your browser, use the full-screen link above."
+    "fallbackNote": "If the embedded app does not display in your browser, use the full-screen link above.",
+    "items": [
+      {
+        "title": "SSSequencing for certainty",
+        "description": "SSSomething to make digital transformation run better.",
+        "href": "/docs/sss-whitepaper.pdf",
+        "label": "Open PDF"
+      }
+    ]
   },
   "contactPage": {
     "heading": "Contact",

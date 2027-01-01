@@ -398,6 +398,37 @@ export default function App() {
                   </a>
                 </div>
               </div>
+
+              {content.playgroundPage.items?.map((item, idx) => (
+                <div
+                  key={idx}
+                  className="p-8 bg-white border border-slate-200/90 rounded-sm shadow-2xs flex flex-col justify-between"
+                >
+                  <div>
+                    <span className="inline-block text-[11px] uppercase tracking-[0.18em] text-slate-500 mb-3">
+                      PDF
+                    </span>
+                    <h2 className="font-serif text-2xl text-slate-900">
+                      {item.title}
+                    </h2>
+                    <p className="mt-3 text-slate-600 leading-relaxed text-sm">
+                      {item.description}
+                    </p>
+                  </div>
+
+                  <div className="mt-8">
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 px-6 py-3 bg-slate-900 text-white text-sm font-medium rounded-sm hover:bg-slate-800 transition-colors"
+                    >
+                      {item.label || 'Open PDF'}
+                      <ExternalLink className="w-4 h-4" />
+                    </a>
+                  </div>
+                </div>
+              ))}
             </div>
           </section>
         )}
